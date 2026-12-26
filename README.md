@@ -2,7 +2,7 @@
 
 An Android app that reads a Hume Band V2 / 2.0 over Bluetooth and keeps the readings on your phone.
 
-**[Download the newest version](https://github.com/InternetWizardL/band-log-releases/raw/main/versions/BandLog-0.6.0.apk)** · [Setup guide with pictures](https://github.com/InternetWizardL/band-log-releases/raw/main/Band-Log-setup-guide.pdf) · [All versions](versions)
+**[Download the newest version](https://github.com/InternetWizardL/band-log-releases/raw/main/versions/BandLog-0.7.0.apk)** · [Setup guide with pictures](https://github.com/InternetWizardL/band-log-releases/raw/main/Band-Log-setup-guide.pdf) · [All versions](versions)
 
 - Needs Android 12 or newer and your own band. There is no iPhone version.
 - Already have it? Open the **Band** tab and tap **Check for updates**.

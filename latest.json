@@ -1,7 +1,7 @@
 {
-  "version": "0.6.0",
-  "code": 600,
+  "version": "0.7.0",
+  "code": 700,
   "size": 22465467,
-  "sha256": "e0a3b7137871d8f0cdf75c029c7a8c989fb67b1c04e0da251a130fcc398d2a20",
-  "notes": "- Tap any metric to open its page: that day's readings, the trend, what it means and how it is worked out\n- How you compare: your week next to people your age, from published studies, with every age group shown. The source is on each page\n- New metrics: Recovery, deep sleep, REM sleep, lowest heart rate, night dip, heart rate awake, active hours and sleep timing\n- Your birth year and sex are only used to pick the age group, and stay on the phone"
+  "sha256": "e84f318ef2249c960f832c4405649603244d7c0314bdf98f2e2f8aca522c1804",
+  "notes": "- A much calmer Today tab: your two rings and one short list, on one screen\n- Tap a line for its page. Heart has live pulse, heart rate and HRV. Body has oxygen, skin temperature and stress. The steps ring opens Activity, the sleep ring opens Sleep\n- Deep sleep, REM sleep and sleep timing are on the Sleep tab\n- \"What the band recorded\" is now Gaps on the Log tab"
 }
