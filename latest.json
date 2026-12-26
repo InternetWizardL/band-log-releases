@@ -1,7 +1,7 @@
 {
-  "version": "0.7.0",
-  "code": 700,
-  "size": 22465467,
-  "sha256": "e84f318ef2249c960f832c4405649603244d7c0314bdf98f2e2f8aca522c1804",
-  "notes": "- A much calmer Today tab: your two rings and one short list, on one screen\n- Tap a line for its page. Heart has live pulse, heart rate and HRV. Body has oxygen, skin temperature and stress. The steps ring opens Activity, the sleep ring opens Sleep\n- Deep sleep, REM sleep and sleep timing are on the Sleep tab\n- \"What the band recorded\" is now Gaps on the Log tab"
+  "version": "1.0.0",
+  "code": 10000,
+  "size": 22530635,
+  "sha256": "d057ce05f889556027d7e064f4473ca0d2d00af0147324c6e77cea2beaa7020c",
+  "notes": "- Band Log is now called Ember, with a new red logo. It is the same app: your readings and settings stay where they are\n- Choose what the widget shows: 15 things to pick from for its four spots, black or see-through, with or without the synced time. Press and hold the widget, or use Edit widget on the Band tab\n- Each widget on the home screen can be set up differently\n- The gray edge around the widget is gone, and the rings are a little finer"
 }
