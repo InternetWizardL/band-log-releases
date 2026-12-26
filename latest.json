@@ -1,7 +1,7 @@
 {
-  "version": "0.4.0",
-  "code": 400,
-  "size": 22318011,
-  "sha256": "afa0a71e3f249528841887ca6ee5dacc4607e26d68a777d867290e4024753bfe",
-  "notes": "- Home screen widget: last night's sleep, today's steps, overnight heart rate and HRV. Add it from the Band tab\n- New look: true black, with a colour and icon for each kind of reading\n- Rings for sleep and steps, filled by how the day compares with your own last 7 days\n- Small graphs on the Today cards, and sleep shaded on the day's charts\n- Sleep tab: overnight heart rate and HRV, and your last 7 nights side by side\n- Trends show your average and how it compares with the period before\n- Live heart rate draws a line as it goes"
+  "version": "0.5.0",
+  "code": 500,
+  "size": 22350779,
+  "sha256": "0aef056382272a2c20e94f6a8ba4baa5369ed20e804609e594633aaad7dc2fc4",
+  "notes": "- The app opens on today, and the arrows go one calendar day at a time, including days with nothing in them\n- \"What the band recorded\" on the Today tab shows when each reading was taken, when the band tried and got nothing, and the longest gap\n- Each sync checks the band's own record numbers and asks again if any did not arrive\n- Each sync also reads how often the band is set to measure\n- Reports now list when readings were taken, without their values"
 }
