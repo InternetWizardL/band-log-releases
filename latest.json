@@ -1,7 +1,7 @@
 {
-  "version": "0.3.1",
-  "code": 301,
-  "size": 22199311,
-  "sha256": "e4fb693874e75e3bd07bb0388f7adbb30cd817fd914958106b978ae6cb5c9140",
-  "notes": "- The update button now looks in the right place. In 0.3.0 it finds nothing, so skip that version"
+  "version": "0.4.0",
+  "code": 400,
+  "size": 22318011,
+  "sha256": "afa0a71e3f249528841887ca6ee5dacc4607e26d68a777d867290e4024753bfe",
+  "notes": "- Home screen widget: last night's sleep, today's steps, overnight heart rate and HRV. Add it from the Band tab\n- New look: true black, with a colour and icon for each kind of reading\n- Rings for sleep and steps, filled by how the day compares with your own last 7 days\n- Small graphs on the Today cards, and sleep shaded on the day's charts\n- Sleep tab: overnight heart rate and HRV, and your last 7 nights side by side\n- Trends show your average and how it compares with the period before\n- Live heart rate draws a line as it goes"
 }
