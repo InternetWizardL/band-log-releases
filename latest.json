@@ -1,7 +1,7 @@
 {
-  "version": "1.0.0",
-  "code": 10000,
-  "size": 22530635,
-  "sha256": "d057ce05f889556027d7e064f4473ca0d2d00af0147324c6e77cea2beaa7020c",
-  "notes": "- Band Log is now called Ember, with a new red logo. It is the same app: your readings and settings stay where they are\n- Choose what the widget shows: 15 things to pick from for its four spots, black or see-through, with or without the synced time. Press and hold the widget, or use Edit widget on the Band tab\n- Each widget on the home screen can be set up differently\n- The gray edge around the widget is gone, and the rings are a little finer"
+  "version": "1.1.0",
+  "code": 10100,
+  "size": 22599615,
+  "sha256": "d052204a27cd07cfb9eca42ea5259b6736b9409d547751607f36c0f97fbf7492",
+  "notes": "- Bedtime button on the Sleep tab: tap Going to bed, then I'm up in the morning. It can also be a spot on your widget\n- New: how long you took to fall asleep, and how much of your time in bed you slept\n- Lying still before you went to bed, like in front of the TV, no longer counts as sleep on nights you use it\n- Forgot to tap? Add or change the times later. If you never said you were up, it asks and suggests when\n- Nights the band missed still show your time in bed, with the pulse and HRV it got\n- The widget has the Ember logo in its top left corner, next to when it last synced\n- The band's own readings are never changed, and bed times are in your exports and restores"
 }
