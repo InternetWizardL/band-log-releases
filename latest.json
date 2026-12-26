@@ -1,0 +1,7 @@
+{
+  "version": "0.3.1",
+  "code": 301,
+  "size": 22199311,
+  "sha256": "e4fb693874e75e3bd07bb0388f7adbb30cd817fd914958106b978ae6cb5c9140",
+  "notes": "- The update button now looks in the right place. In 0.3.0 it finds nothing, so skip that version"
+}
