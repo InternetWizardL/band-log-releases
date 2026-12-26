@@ -1,7 +1,7 @@
 {
-  "version": "0.5.1",
-  "code": 501,
-  "size": 22350779,
-  "sha256": "8b973edd027d06efcd83489f3838dbf82aeed06e08b15c58cbcf912fec4b6989",
-  "notes": "- Readings the band stamped with a future date no longer show up as the newest day. They are kept, and are in exports\n- A clear warning, also on the widget, when the band has the wrong date, with how to fix it\n- Reports list any odd dates"
+  "version": "0.6.0",
+  "code": 600,
+  "size": 22465467,
+  "sha256": "e0a3b7137871d8f0cdf75c029c7a8c989fb67b1c04e0da251a130fcc398d2a20",
+  "notes": "- Tap any metric to open its page: that day's readings, the trend, what it means and how it is worked out\n- How you compare: your week next to people your age, from published studies, with every age group shown. The source is on each page\n- New metrics: Recovery, deep sleep, REM sleep, lowest heart rate, night dip, heart rate awake, active hours and sleep timing\n- Your birth year and sex are only used to pick the age group, and stay on the phone"
 }
