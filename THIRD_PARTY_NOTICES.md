@@ -1,0 +1,29 @@
+# Third-party notices
+
+The band protocol in `core/` is derived from [j2208-band-tools](https://github.com/brendangooden/j2208-band-tools), under the licence below.
+
+Three other projects were read to cross-check behaviour; no code was copied from them: [Remaxmobility/Hume](https://github.com/Remaxmobility/Hume) (MIT), [hume-band-local](https://github.com/Nachtwulfe/hume-band-local) (MIT) and [band-export](https://github.com/dhruvbangera/band-export).
+
+## j2208-band-tools
+
+MIT License
+
+Copyright (c) 2026 Brendan Gooden
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
