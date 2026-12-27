@@ -1,7 +1,7 @@
 {
-  "version": "1.1.0",
-  "code": 10100,
-  "size": 22599615,
-  "sha256": "d052204a27cd07cfb9eca42ea5259b6736b9409d547751607f36c0f97fbf7492",
-  "notes": "- Bedtime button on the Sleep tab: tap Going to bed, then I'm up in the morning. It can also be a spot on your widget\n- New: how long you took to fall asleep, and how much of your time in bed you slept\n- Lying still before you went to bed, like in front of the TV, no longer counts as sleep on nights you use it\n- Forgot to tap? Add or change the times later. If you never said you were up, it asks and suggests when\n- Nights the band missed still show your time in bed, with the pulse and HRV it got\n- The widget has the Ember logo in its top left corner, next to when it last synced\n- The band's own readings are never changed, and bed times are in your exports and restores"
+  "version": "1.2.0",
+  "code": 10200,
+  "size": 22632387,
+  "sha256": "9e10b5eafebd4ca0bf99ac4b14957cff59263424c8e488855820a87f12db8701",
+  "notes": "- Sleep score out of 100, built the way Apple Watch does it: 50 points for duration, 30 for a steady bedtime, 20 for few interruptions, with the same ratings\n- Ember then takes points off for what that leaves out: a pulse or HRV that is off for you, and more than 30 minutes to fall asleep. The page also shows the score without this, to compare with an Apple Watch\n- Tap it on the Sleep tab to see where the points came from and how it moves over time\n- It is on the Today tab too, and can be a spot on your widget\n- The full score starts once there are 3 earlier nights to compare your bedtime with. Until then it shows your points so far"
 }
