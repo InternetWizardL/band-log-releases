@@ -1,7 +1,7 @@
 {
-  "version": "1.2.0",
-  "code": 10200,
+  "version": "1.2.1",
+  "code": 10201,
   "size": 22632387,
-  "sha256": "9e10b5eafebd4ca0bf99ac4b14957cff59263424c8e488855820a87f12db8701",
-  "notes": "- Sleep score out of 100, built the way Apple Watch does it: 50 points for duration, 30 for a steady bedtime, 20 for few interruptions, with the same ratings\n- Ember then takes points off for what that leaves out: a pulse or HRV that is off for you, and more than 30 minutes to fall asleep. The page also shows the score without this, to compare with an Apple Watch\n- Tap it on the Sleep tab to see where the points came from and how it moves over time\n- It is on the Today tab too, and can be a spot on your widget\n- The full score starts once there are 3 earlier nights to compare your bedtime with. Until then it shows your points so far"
+  "sha256": "213205bf449c0c63ce947e26f39dea3d43e46df010dcf0767bc5750bc8f7e811",
+  "notes": "- Going to bed and I'm up now sync the band too, from the app or the widget. After I'm up it syncs once more half an hour later, because the band may only finish the night once you have been up for a bit"
 }
