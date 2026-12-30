@@ -4,6 +4,8 @@ The band protocol in `core/` is derived from [j2208-band-tools](https://github.c
 
 Three other projects were read to cross-check behaviour; no code was copied from them: [Remaxmobility/Hume](https://github.com/Remaxmobility/Hume) (MIT), [hume-band-local](https://github.com/Nachtwulfe/hume-band-local) (MIT) and [band-export](https://github.com/dhruvbangera/band-export).
 
+Barcodes are read with [ZXing](https://github.com/zxing/zxing) (Apache License 2.0). Product information comes from [Open Food Facts](https://world.openfoodfacts.org), made available under the [Open Database License](https://opendatacommons.org/licenses/odbl/1-0/). It is written by volunteers and can be wrong.
+
 ## j2208-band-tools
 
 MIT License
