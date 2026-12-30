@@ -1,7 +1,7 @@
 {
-  "version": "1.2.1",
-  "code": 10201,
-  "size": 22632387,
-  "sha256": "213205bf449c0c63ce947e26f39dea3d43e46df010dcf0767bc5750bc8f7e811",
-  "notes": "- Going to bed and I'm up now sync the band too, from the app or the widget. After I'm up it syncs once more half an hour later, because the band may only finish the night once you have been up for a bit"
+  "version": "1.3.0",
+  "code": 10300,
+  "size": 22682311,
+  "sha256": "f05652a2c7500e7dafbb7e434207281b1d2aae2eb30c44ddc211840744cd8593",
+  "notes": "- Notifications, off until you turn them on in the Band tab: your sleep score in the morning, a bedtime reminder with the button on it, a question if you forget to tap I'm up, and a warning if the band is low, has the wrong date or has not synced for a day\n- Fixed: a double tap on the bedtime button undid itself, and on I'm up it could start a new night\n- Fixed: a night with a long hole in the recording counted only its longest part. With bed times it is now one night\n- Fixed: setting the wake time of a forgotten afternoon nap could put it on the wrong day\n- Fixed: for a moment after opening the app, the button said Going to bed even if you were in bed\n- Fixed: time to fall asleep could say 0 when the band already had you asleep\n- If the band corrects a night or a day after it was synced, the corrected version is now kept"
 }
