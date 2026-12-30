@@ -1,7 +1,7 @@
 {
-  "version": "1.4.0",
-  "code": 10400,
-  "size": 26806672,
-  "sha256": "3309efe354fe6809b97a1fb86b1742d373f4e41f65b470f1a944627a02cf4030",
-  "notes": "- Daily log: make your own list of what you take, like coffee, supplements, meds or food, then log each with one tap on the Today tab. Change the time, undo, or add to earlier days\n- How it goes with your sleep: after at least 5 nights with something and 5 without, it tells you if your nights clearly differ. A clue, not proof\n- Barcode scanner: scan something new to fill in its name and what is in it. Scan something on your list to log it\n- Barcodes are read on the phone. Looking one up sends only the number to Open Food Facts, a free public product list, and only once you agree. That code is walled off from your health data\n- The daily log can be a spot on your widget, and is in your exports and restores"
+  "version": "1.5.0",
+  "code": 10500,
+  "size": 26872208,
+  "sha256": "49c8c3a33e7f4c69d1318768a50920cef2501d1944480854888b357989790442",
+  "notes": "- The daily log now lives in the Log tab. The one-tap card stays on Today and opens it\n- Whole month: a calendar of what you took, how it adds up and how you slept. Tap a day to change just that day\n- Fill in a month at once: pick something, tap the days you took it, or use Every day or Weekdays. Days you already logged keep their own times\n- Filling in one thing never counts as proof that you skipped the others"
 }
